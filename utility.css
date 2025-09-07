@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&family=Kalnia+Glaze:wght@100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root{
+    --a:0;
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto',sans-serif;
+    
+}
+.left{
+    width: 35vw;
+    padding: 10px 0px;
+
+}
+.right{
+    width: 65vw;
+    position: relative;
+}
+ .home ul li{
+    width: 18px;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding-top:20px ;
+    font-weight: bold;
+ }
+body {
+    background-color: #121212;
+    color: white;
+}
+
+.border {
+    border: 2px solid red;
+    margin: 2px;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.bg-grey {
+    background-color: #121212;
+}
+
+.rounded {
+    border-radius: 7px;
+}
+
+.home {}
+
+.m-1 {
+    margin: 5px;
+}
+
+.p-1 {
+    padding: 10px;
+}
+
+.library {
+    min-height: 100vh;
+    position: relative;
+}
+
+.heading {
+    width: 100%;
+    display: flex;
+    font-weight: bold;
+    gap: 15px;
+    padding-top: 14px;
+    padding: 23px 10px;
+    align-items: center;
+    font-size: 10px;
+}
+
+.heading img {
+    width: 20px;
+}
+
+.footer {
+    display: flex;
+    font-size: 10px;
+    gap: 10px;
+    position: absolute;
+    bottom: 0px;
+    padding: 10px 0px;
+}
+
+.footer a {
+    color: grey;
+}
+
+.signup {
+    background-color: rgb(34, 34, 34);
+    color: rgb(94, 88, 88);
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button>* {
+    margin: 0 12px;
+}
+
+.signup:hover {
+    color: white;
+    font-size: 17px;
+}
+
+.login {
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+    width: 79px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.login:hover {
+    width: 81px;
+    font-weight: bolder;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(34, 34, 34);
+}
+
+.header>* {
+    padding: 18px;
+}
+
+.right {
+    margin: 16px 0px;
+
+}
+
+.spotify-playlist {
+    padding: 16px;
+
+
+}
+
+.cardcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px;
+    max-height: 80vh;
+    overflow-y: scroll;
+}
+
+.card {
+    width: 178px;
+    background-color: #252525;
+    padding: 9px;
+    border-radius: 5px;
+    position: relative;
+    transition: all .9s;
+}
+.card:hover{
+    background-color: rgb(63, 56, 56);
+    cursor: pointer;
+    --a: 1;
+}
+
+.card>* {
+    padding-top: 10px;
+}
+
+.card img {
+    object-fit: contain;
+    width: 100%;
+
+}
+
+.play {
+    border-radius: 30px;
+    background-color: #00ff00;
+    width: 38px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    position: absolute;
+    right: 18px;
+    top: 147px;
+    opacity: var(--a);
+    cursor: pointer;
+}
+.play:hover{
+    opacity: 1;
+}
+
+.play svg {
+    width: 40px;
+    padding-left: 5px;
+
+}
+
+.playbar {
+    position: fixed;
+    bottom: 50px;
+    background-color: rgb(211, 220, 211);
+    width: 80%;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 60vw;
+    border-radius: 10px;
+    height: 35px;
+    filter: invert(1);
+
+}
+
+.playsongs {
+    padding: 0px 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.songlist {
+    height: 444px;
+    overflow: auto;
+    margin-bottom: 44px;
+}
+
+.songlist ul {
+    padding: 0px 12px;
+    width: 344px;
+
+}
+
+.songlist .info {
+    font-size: 13px;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0px;
+    border: 1px solid white;
+    border-radius: 3px;
+    margin: 10px 0px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.playnow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playnow span {
+    width: 64px;
+    font-size: 12px;
+    padding: 12px;
+}
+
+.seekbar {
+    height: 2px;
+    width: 98%;
+    background: black;
+    bottom: 0;
+    position: absolute;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 13px;
+    height: 13px;
+    background-color: black;
+    border-radius: 22px;
+    bottom: 5px;
+    left: 0%;
+    position: relative;
+    transition: left 0.5s;
+}
+
+.playsongs img {
+    cursor: pointer;
+}
+
+.songinfo {
+    color: black;
+    padding: 0px 12px;
+    width: 100px;
+}
+
+.songtime {
+    width: 125px;
+    color: black;
+    padding: 0px 12px;
+}
+
+.timevol {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.playbar .playcollection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.hamburger {
+    display: none;
+}
+
+.hamburgerContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+.left .close {
+    position: absolute;
+    right: 30px;
+    top: 50px;
+}
+
+.volume{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.range input{
+    cursor: pointer;
+}
+
+
+@media (max-width: 1000px) {
+    .left {
+        background-color: black;
+        position: absolute;
+        left: -120%;
+        transition: all .3s;
+        z-index: 3;
+        width: 350px;
+    }
+
+    .right {
+        width: 100vw;
+    }
+
+    .playbar {
+        width: calc(100vw-60px);
+    }
+
+    .seekbar {
+        width: calc(100vw-50px);
+    }
+
+    .left .close {
+        position: absolute;
+        right: 30px;
+        top: 50px;
+    }
+
+    .cardcontainer {
+        justify-content: center;
+
+    }
+    .timevol {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+/* For WebKit browsers like Chrome, Safari */
+::-webkit-scrollbar {
+    width: 12px;
+    /* Adjust the width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: #2c2c2c;
+    /* Dark background for the track */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444;
+    /* Dark color for the thumb (scrollbar handle) */
+    border-radius: 6px;
+    /* Optional: rounded corners for the scrollbar handle */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #666;
+    /* Lighter color when hovering over the scrollbar handle */
+}
+
+/* For Firefox */
+* {
+    scrollbar-width: thin;
+    /* Makes the scrollbar thinner */
+    scrollbar-color: #444 #2c2c2c;
+    /* Scrollbar color and track color */
+}
